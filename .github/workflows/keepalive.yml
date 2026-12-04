@@ -2,13 +2,20 @@ name: Keep render service awake
 
 on:
   schedule:
-    # Every 10 minutes. Render's free tier spins down after ~15 minutes idle.
-    - cron: "*/10 * * * *"
+    # Every 5 minutes, on GitHub's servers. Render's free tier spins down
+    # after ~15 minutes without traffic, so this keeps it warm with no
+    # laptop or phone involved.
+    - cron: "*/5 * * * *"
   workflow_dispatch:
+
+concurrency:
+  group: keepalive
+  cancel-in-progress: false
 
 jobs:
   ping:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Ping the live site
         run: |
