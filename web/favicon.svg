@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="teal" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD4BF"/>
+      <stop offset=".55" stop-color="#14B8A6"/>
+      <stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#teal)"/>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="none" stroke="#FFFFFF" stroke-opacity=".22"/>
+
+  <!-- Motion lines -->
+  <g stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity=".45">
+    <path d="M9 26.5h5"/>
+    <path d="M7 32.5h4"/>
+    <path d="M9.5 38.5h4.5"/>
+  </g>
+
+  <!-- Cargo box -->
+  <rect x="14" y="24" width="24" height="15" rx="2.6" fill="#FFFFFF"/>
+  <path d="M19 24v15" stroke="#0F766E" stroke-opacity=".16" stroke-width="1.4"/>
+
+  <!-- Cab -->
+  <path d="M38 28.5h5.8c.9 0 1.7.4 2.2 1.1l4 5.2c.3.4.5.9.5 1.4v1.8c0 .8-.7 1.5-1.5 1.5H38V28.5Z" fill="#FFFFFF"/>
+  <path d="M41 31h2.5c.4 0 .8.2 1.1.5l2 2.5H41V31Z" fill="#0F766E" fill-opacity=".85"/>
+
+  <!-- Wheels -->
+  <circle cx="21.5" cy="41.5" r="4.4" fill="#FFFFFF"/>
+  <circle cx="21.5" cy="41.5" r="1.5" fill="#0F766E"/>
+  <circle cx="45" cy="41.5" r="4.4" fill="#FFFFFF"/>
+  <circle cx="45" cy="41.5" r="1.5" fill="#0F766E"/>
+
+  <!-- Road -->
+  <path d="M11 48.5h42" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity=".35"/>
+
+  <!-- Brand accent -->
+  <circle cx="51.5" cy="14.5" r="3" fill="#F59E0B"/>
+</svg>

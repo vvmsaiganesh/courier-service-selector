@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: waypoint-courier
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: PORT
+        value: 8080

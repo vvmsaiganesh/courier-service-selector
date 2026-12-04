@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Waypoint Courier — compare Standard, Express, and Same-Day delivery with clear pricing and delivery windows.">
+  <meta name="theme-color" content="#f4f8fc">
+  <title>WayPoint</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/logo.svg">
+  <link rel="preload" href="/fonts/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/ibm-plex-serif-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/ibm-plex-serif-italic-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="Waypoint Courier home">
+        <img src="/logo.svg" alt="" width="38" height="38">
+        <span class="brand-word">
+          <span class="brand-name">WAYPOINT</span>
+          <span class="brand-sub">COURIER</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#how">How it works</a>
+        <a class="nav-cta" href="#quote">Get a quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Logistics &amp; Smart Transport</p>
+      <h1>Courier service,<br><span>made effortless.</span></h1>
+      <p class="subtitle">
+        Enter your parcel details and compare Standard, Express, and Same-Day
+        delivery — with clear pricing and delivery windows.
+      </p>
+      <div class="trust-row">
+        <span>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+          Transparent pricing
+        </span>
+        <span>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg>
+          Clear delivery windows
+        </span>
+        <span>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3 19 6v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3Z"/><path d="m9 11.5 2 2 4-4"/></svg>
+          No hidden fees
+        </span>
+      </div>
+    </section>
+
+    <section class="quote-section" id="quote">
+      <div class="quote-card">
+        <div class="quote-head">
+          <div>
+            <p class="kicker">Instant quote</p>
+            <h2>Tell us about your parcel</h2>
+          </div>
+          <span class="time-badge">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg>
+            Under a minute
+          </span>
+        </div>
+
+        <form action="/quote" method="post">
+          <fieldset class="services">
+            <legend>Choose a service</legend>
+            <div class="service-grid">
+
+              <label class="service-option">
+                <input type="radio" name="service" value="STANDARD" checked>
+                <span class="service-body">
+                  <span class="service-top">
+                    <span class="service-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3.5 7.5 12 3l8.5 4.5v9L12 21l-8.5-4.5v-9Z"/><path d="m3.5 7.5 8.5 4.5 8.5-4.5M12 12v9"/></svg>
+                    </span>
+                    <span class="radio-dot" aria-hidden="true"></span>
+                  </span>
+                  <span class="service-name">Standard</span>
+                  <span class="service-meta">5–7 business days</span>
+                  <span class="service-price"><small>from</small> &#8377;50</span>
+                </span>
+              </label>
+
+              <label class="service-option">
+                <input type="radio" name="service" value="EXPRESS">
+                <span class="service-body">
+                  <span class="service-top">
+                    <span class="service-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m13 2-9 12h6l-1 8 9-12h-6l1-8Z"/></svg>
+                    </span>
+                    <span class="radio-dot" aria-hidden="true"></span>
+                  </span>
+                  <span class="service-name">Express</span>
+                  <span class="service-meta">2–3 business days</span>
+                  <span class="service-price"><small>from</small> &#8377;120</span>
+                </span>
+              </label>
+
+              <label class="service-option">
+                <input type="radio" name="service" value="SAME_DAY">
+                <span class="service-body">
+                  <span class="service-top">
+                    <span class="service-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.2 2"/></svg>
+                    </span>
+                    <span class="radio-dot" aria-hidden="true"></span>
+                  </span>
+                  <span class="service-name">Same-Day</span>
+                  <span class="service-meta">By 8:00 PM today</span>
+                  <span class="service-price"><small>from</small> &#8377;250</span>
+                </span>
+              </label>
+
+            </div>
+          </fieldset>
+
+          <div class="field-grid">
+            <label class="field">
+              <span>Parcel weight</span>
+              <span class="input-wrap">
+                <input type="number" name="weight" min="0.1" max="100" step="0.1" value="2.0" required>
+                <span class="unit" aria-hidden="true">kg</span>
+              </span>
+              <small>0.1 – 100.0 kg</small>
+            </label>
+
+            <label class="field">
+              <span>Destination zone</span>
+              <span class="select-wrap">
+                <select name="zone" required>
+                  <option value="LOCAL">Local — same city</option>
+                  <option value="REGIONAL">Regional — same state</option>
+                  <option value="NATIONAL">National — within country</option>
+                  <option value="INTERNATIONAL">International</option>
+                </select>
+              </span>
+              <small>Zone pricing is applied automatically.</small>
+            </label>
+          </div>
+
+          <button class="btn btn-primary btn-block" type="submit">
+            Get my quote
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <p class="form-note">All prices in INR. Same-Day is available for Local and Regional parcels up to 25 kg.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-head section-head--center">
+        <div>
+          <p class="kicker">Services</p>
+          <h2>A service for every parcel.</h2>
+        </div>
+        <p class="section-lede">Choose the delivery window that fits the parcel — from considered economy to same-day urgency.</p>
+      </div>
+
+      <div class="service-cards">
+        <article class="service-card">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3.5 7.5 12 3l8.5 4.5v9L12 21l-8.5-4.5v-9Z"/><path d="m3.5 7.5 8.5 4.5 8.5-4.5M12 12v9"/></svg>
+            </span>
+            <span class="card-tag">Economy</span>
+          </div>
+          <h3>Standard</h3>
+          <p>Reliable, economical delivery for everyday parcels — handled with care from counter to doorstep.</p>
+          <div class="card-meta">
+            <div class="meta-item">
+              <span>Delivery</span>
+              <strong>5–7 business days</strong>
+            </div>
+            <div class="meta-item meta-item--price">
+              <span>Starting at</span>
+              <strong>&#8377;50</strong>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m13 2-9 12h6l-1 8 9-12h-6l1-8Z"/></svg>
+            </span>
+            <span class="card-tag">Priority</span>
+          </div>
+          <h3>Express</h3>
+          <p>Priority movement for time-sensitive parcels, with a shorter window and the same attention to detail.</p>
+          <div class="card-meta">
+            <div class="meta-item">
+              <span>Delivery</span>
+              <strong>2–3 business days</strong>
+            </div>
+            <div class="meta-item meta-item--price">
+              <span>Starting at</span>
+              <strong>&#8377;120</strong>
+            </div>
+          </div>
+        </article>
+
+        <article class="service-card accent-card">
+          <div class="card-top">
+            <span class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.2 2"/></svg>
+            </span>
+            <span class="card-tag">Same-day</span>
+          </div>
+          <h3>Same-Day</h3>
+          <p>For urgent Local and Regional parcels up to 25 kg. Booked today, delivered today — no overnight wait.</p>
+          <div class="card-meta">
+            <div class="meta-item">
+              <span>Delivery</span>
+              <strong>By 8:00 PM today</strong>
+            </div>
+            <div class="meta-item meta-item--price">
+              <span>Starting at</span>
+              <strong>&#8377;250</strong>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="services-note">Not sure which fits? <a href="#quote">Compare all three with a quote</a>.</p>
+    </section>
+
+    <section class="section" id="how">
+      <div class="how-panel">
+        <div class="how-copy">
+          <p class="kicker">How it works</p>
+          <h2>From details to doorstep.</h2>
+          <p>Three simple steps to a clear, all-inclusive courier quote. No account, no hidden charges, no guesswork.</p>
+          <a class="text-link" href="#quote">Start a quote <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <ol class="step-list">
+          <li>
+            <span class="step-num">01</span>
+            <div><h3>Enter your parcel details</h3><p>Add the weight and destination zone.</p></div>
+          </li>
+          <li>
+            <span class="step-num">02</span>
+            <div><h3>Compare the services</h3><p>See the charge and delivery window side by side.</p></div>
+          </li>
+          <li>
+            <span class="step-num">03</span>
+            <div><h3>Choose and send</h3><p>Pick the service that fits and you are ready to go.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="brand" href="/" aria-label="Waypoint Courier home">
+          <img src="/logo.svg" alt="" width="38" height="38">
+          <span class="brand-word"><span class="brand-name">WAYPOINT</span><span class="brand-sub">COURIER</span></span>
+        </a>
+        <p>Clear courier pricing for every parcel.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Services</h4>
+          <a href="#services">Standard</a>
+          <a href="#services">Express</a>
+          <a href="#services">Same-Day</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="#services">Services</a>
+          <a href="#how">How it works</a>
+          <a href="#quote">Get a quote</a>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p>hello@waypoint.com</p>
+          <p>Mon–Sat &middot; 9:00–19:00</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Waypoint Courier. All rights reserved.</p>
+      <p>Fixed sample rates &middot; Built with Java</p>
+    </div>
+  </footer>
+</body>
+</html>
