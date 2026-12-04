@@ -7,22 +7,40 @@ on:
     # laptop or phone involved.
     - cron: "*/5 * * * *"
   workflow_dispatch:
-
-concurrency:
-  group: keepalive
-  cancel-in-progress: false
+    inputs:
+      duration_minutes:
+        description: "Keep pinging continuously for this many minutes (0 = one ping)"
+        required: false
+        default: "0"
 
 jobs:
   ping:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    # GitHub's hard limit is 6 hours per job; stay just under it.
+    timeout-minutes: 350
     steps:
       - name: Ping the live site
-        run: |
-          set -e
-          URL="${KEEPALIVE_URL:-https://waypoint-courier.onrender.com/}"
-          echo "Pinging $URL"
-          curl -fsS --max-time 60 --retry 3 --retry-delay 15 "$URL" > /dev/null
-          echo "OK"
         env:
-          KEEPALIVE_URL: ${{ vars.KEEPALIVE_URL }}
+          KEEPALIVE_URL: ${{ vars.KEEPALIVE_URL || 'https://waypoint-courier.onrender.com/' }}
+          DURATION_MINUTES: ${{ github.event.inputs.duration_minutes || '0' }}
+        run: |
+          set -u
+          url="$KEEPALIVE_URL"
+          minutes="${DURATION_MINUTES:-0}"
+          # Cap at 340 minutes so the 350-minute job timeout is never hit.
+          if [ "$minutes" -gt 340 ]; then minutes=340; fi
+          end=$(( $(date +%s) + minutes * 60 ))
+          echo "Pinging $url (continuous for ${minutes} min)"
+          while :; do
+            if curl -fsS --max-time 60 --retry 2 --retry-delay 10 "$url" > /dev/null; then
+              echo "$(date -u +%H:%M:%SZ) OK"
+            else
+              echo "$(date -u +%H:%M:%SZ) ping failed, will retry"
+            fi
+            now=$(date +%s)
+            if [ "$now" -ge "$end" ]; then break; fi
+            # Sleep 5 minutes, but never past the end time.
+            remaining=$(( end - now ))
+            if [ "$remaining" -lt 300 ]; then sleep "$remaining"; else sleep 300; fi
+          done
+          echo "Done."
